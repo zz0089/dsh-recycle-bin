@@ -38,7 +38,7 @@
 先把仓库克隆到本地，然后在仓库根目录执行：
 
 ```powershell
-git clone <你的仓库地址> dsh-recycle-bin
+git clone https://github.com/zz0089/dsh-recycle-bin dsh-recycle-bin
 cd dsh-recycle-bin
 node scripts/install.mjs
 ```
