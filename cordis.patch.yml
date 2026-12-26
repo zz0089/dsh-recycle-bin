@@ -1,0 +1,5 @@
+# Inserts the recycle-bin host plugin and its web client into the active
+# DSH profile. Works in both the desktop app and DSH NEXT (community).
+- insert:
+    - id: dsh-recycle-bin
+      name: dsh-recycle-bin
